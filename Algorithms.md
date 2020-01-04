@@ -31,4 +31,3 @@
  * vertexToInfinity() 
  * setTags()
  * getGraph()
- * 

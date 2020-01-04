@@ -5,7 +5,7 @@ Welcome to the Graph_ex2 wiki!
 * we choose the Data structure Hash Table to the graph. because, the hash table could support a large number of nodes and can get a edge, add/remove node, connect two point to edge, get all the nodes/edge and return the node size in 0(1) run Time.
 @ Authors DZand And tehilauzan
 
-the project divide to five package:
+the project divide to 3 package:
 
 ## 1. algorithms:
    contains some algorithms on graph like: the shortest way from one node to another, check if graph is connected.

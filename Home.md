@@ -7,13 +7,13 @@ Welcome to the Graph_ex2 wiki!
 
 the project divide to five package:
 
-## 1. algorithms package:
+## 1. algorithms:
    contains some algorithms on graph like: the shortest way from one node to another, check if graph is connected.
    to extend about the function in algorithms package, enter to algorithms page.
 
-## 2. dataStructure contains:
+## 2. dataStructure:
 
 ## 3. Graph_GUI:
 
-## 4.utils.
+## 4.utils:
 

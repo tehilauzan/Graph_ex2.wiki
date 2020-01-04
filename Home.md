@@ -12,8 +12,10 @@ the project divide to five package:
    to extend about the function in algorithms package, enter to algorithms page.
 
 ## 2. dataStructure:
+   represent the data structure of the graph. in our case the data Structure is hash table one for the nodes and on for 
+   edges. this packege contains functions on edge and node like remove/add/set/get and connect between two points.
 
 ## 3. Graph_GUI:
-
-## 4.utils:
-
+   this packege represent a gui of graph. with JFrame when run this class open windows that from him you can see the 
+   graph, you can save and load graphs, you can also used the functions in algorithms class and represent the graphs after 
+   run the algorithms functions. 

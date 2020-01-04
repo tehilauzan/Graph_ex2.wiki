@@ -1,7 +1,8 @@
 Welcome to the Graph_ex2 wiki!
 
-# overview on out project:
+# overview on our project:
 this project represent data structure for directed graph. including data structure how fit to graphs, numbers of algorithms on graphs and also provides GUI to user to see the graphs.
+@ outers DZand And tehilsuzan
 
 the project divide to five package:
 

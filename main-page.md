@@ -1,9 +1,9 @@
 Welcome to the Graph_ex2 wiki!
-# Graphs
 
+# overview on out project:
 this project represent data structure for directed graph. including data structure how fit to graphs, numbers of algorithms on graphs and also provides GUI to user to see the graphs.
 
-the project divide to four package:
+the project divide to five package:
 
 ## 1. algorithms package contains:
 ### graph_algorithms (interface): represents the "regular" Graph Theory algorithms including:

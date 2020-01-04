@@ -21,6 +21,36 @@ this package contains the six class that represent the Data Structure of the Dir
  * removeNode(int key) - remove Node from the hash table.
  * removeEdge(int src, int dest)- remove Edge from the hash table.
  * nodeSize() - return the number of the node.
-functions that return the class's varieble - edgeSize(), getMC(), getNodeHash(), getEdgeHash().
-functions that set the class's varieble - setEdgeHash, setHashnodes, setEdgeSize.
-## graph(interface) - This interface represents a directional weighted graph.
+ * functions that return the class's varieble - edgeSize(), getMC(), getNodeHash(), getEdgeHash().
+ * functions that set the class's varieble - setEdgeHash, setHashnodes, setEdgeSize.
+
+## graph (interface) - This interface represents a directional weighted graph.
+ * getNode(int key)
+ * getEdge(int src, int dest)
+ * addNode(node_data n)
+ * connect(int src, int dest, double w)
+ * getV()
+ * getE(int node_id)
+ * removeNode(int key)
+ * removeEdge(int src, int dest)
+ * nodeSize()
+ * edgeSize()
+ * getMC()
+
+## edgeData - that implement the interface edge_data.
+### variable of the class:
+ * int src - represent the source node of the edge.
+ * int dest - represent the Destination node of the edge.
+ * double weight - represent the weight of the edge.
+ * String info
+ * int tag
+### constructors:
+
+## edge_data (interface) - This interface represents the set of operations applicable on a directional edge(src,dest) in a (directional) weighted graph.
+ * getSrc()
+ * getDest()
+ * getWeight()
+ * getInfo()
+ * setInfo(String s)
+ * getTag()
+ * setTag(int t)

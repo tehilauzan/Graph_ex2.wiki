@@ -5,7 +5,9 @@ this project represent data structure for directed graph. including data structu
 
 the project divide to five package:
 
-## 1. algorithms package contains some algorithms on graph like the shortest way to one node to enther. to extend about the function in algorithms package, enter to 
+## 1. algorithms package:
+   contains some algorithms on graph like: the shortest way from one node to another, check if graph is connected.
+   to extend about the function in algorithms package, enter to algorithms page.
 ### graph_algorithms (interface): represents the "regular" Graph Theory algorithms including:
 
  * clone()

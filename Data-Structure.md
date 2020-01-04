@@ -1,1 +1,26 @@
-Data Structure 
+# Data Structure package
+this package contains the six class that represent the Data Structure of the Directed Graph. 
+
+## DGraph: represents the implement of graph class, including function on node and edge. we choose Hash Table to be the
+ Data Structure of the Directed Graph.
+### variable of the class:
+ * Hashtable<Integer,node_data> node - key represent the key of the node and value represent all the Features Of The Node).
+ * Hashtable<Integer , Hashtable <Integer,edge_data>> edge - the key represent the source of the node and the value is Hash Table too in this Hase The key will be the Destination of the Node And the Value will be all the Features Of The edge.
+ * int mc - represent all the change that been in the Graph.
+ * int edgeSize; - represent the edge size.
+### constructors:
+ * DGraph() - default constructor
+ * DGraph(graph graph) 
+### Functions:
+ * getNode(int key) - return node_data by Given Key.
+ * getEdge(int src, int dest) - return edge_data by Given source and Destination node.
+ * addNode(node_data n) - add the given node to the hash table node.
+ * connect(int src, int dest, double w) - connect edge by source and Destination node and set the weight of the edge.
+ * getV() - return collections of all the nodes.
+ * getE(int node_id) - return collections of all the edge that there source node is the given node.
+ * removeNode(int key) - remove Node from the hash table.
+ * removeEdge(int src, int dest)- remove Edge from the hash table.
+ * nodeSize() - return the number of the node.
+functions that return the class's varieble - edgeSize(), getMC(), getNodeHash(), getEdgeHash().
+functions that set the class's varieble - setEdgeHash, setHashnodes, setEdgeSize.
+## graph(interface) - This interface represents a directional weighted graph.
